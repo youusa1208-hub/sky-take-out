@@ -1,0 +1,49 @@
+package com.sky.entity;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import java.io.Serializable;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+/**
+ * セットメニュー
+ */
+@Data
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+public class Setmeal implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    private Long id;
+
+    //カテゴリID
+    private Long categoryId;
+
+    //セットメニュー名
+    private String name;
+
+    //セットメニュー価額
+    private BigDecimal price;
+
+    //ステータス 0: 停用 1: 有効
+    private Integer status;
+
+    //詳細情報
+    private String description;
+
+    //画像
+    private String image;
+
+    private LocalDateTime createTime;
+
+    private LocalDateTime updateTime;
+
+    private Long createUser;
+
+    private Long updateUser;
+}

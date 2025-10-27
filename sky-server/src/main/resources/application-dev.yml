@@ -1,0 +1,32 @@
+sky:
+  datasource:
+    driver-class-name:
+    host: localhost
+    port:
+    database:
+    username:
+    password:
+
+  alioss:
+    endpoint:
+    access-key-id:
+    access-key-secret:
+    bucket-name:
+
+  redis:
+    host: localhost
+    port:
+#    password:
+    database:
+
+  wechat:
+    appid:
+    secret:
+#    mchid:
+#    mchSerialNo:
+#    privateKeyFilePath:
+#    apiV3Key:
+#    weChatPayCertFilePath:
+#    notifyUrl:
+#    refundNotifyUrl:
+
